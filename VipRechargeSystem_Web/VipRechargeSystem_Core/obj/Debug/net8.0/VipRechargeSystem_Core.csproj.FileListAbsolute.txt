@@ -1,0 +1,17 @@
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRechargeSystem_Core.csproj.AssemblyReference.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRechargeSystem_Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRechargeSystem_Core.AssemblyInfoInputs.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRechargeSystem_Core.AssemblyInfo.cs
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRechargeSystem_Core.csproj.CoreCompileInputs.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\bin\Debug\net8.0\VipRechargeSystem_Core.deps.json
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\bin\Debug\net8.0\VipRechargeSystem_Core.runtimeconfig.json
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\bin\Debug\net8.0\VipRechargeSystem_Core.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\bin\Debug\net8.0\VipRechargeSystem_Core.pdb
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\bin\Debug\net8.0\VipRechargeSystem_Domain.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\bin\Debug\net8.0\VipRechargeSystem_Domain.pdb
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRecha.9D23B1C7.Up2Date
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRechargeSystem_Core.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\refint\VipRechargeSystem_Core.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRechargeSystem_Core.pdb
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\VipRechargeSystem_Core.genruntimeconfig.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Core\obj\Debug\net8.0\ref\VipRechargeSystem_Core.dll

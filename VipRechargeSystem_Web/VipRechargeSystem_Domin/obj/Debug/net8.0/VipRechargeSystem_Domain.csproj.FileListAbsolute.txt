@@ -1,0 +1,11 @@
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\bin\Debug\net8.0\VipRechargeSystem_Domain.deps.json
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\bin\Debug\net8.0\VipRechargeSystem_Domain.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\bin\Debug\net8.0\VipRechargeSystem_Domain.pdb
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\obj\Debug\net8.0\VipRechargeSystem_Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\obj\Debug\net8.0\VipRechargeSystem_Domain.AssemblyInfoInputs.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\obj\Debug\net8.0\VipRechargeSystem_Domain.AssemblyInfo.cs
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\obj\Debug\net8.0\VipRechargeSystem_Domain.csproj.CoreCompileInputs.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\obj\Debug\net8.0\VipRechargeSystem_Domain.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\obj\Debug\net8.0\refint\VipRechargeSystem_Domain.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\obj\Debug\net8.0\VipRechargeSystem_Domain.pdb
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Domin\obj\Debug\net8.0\ref\VipRechargeSystem_Domain.dll

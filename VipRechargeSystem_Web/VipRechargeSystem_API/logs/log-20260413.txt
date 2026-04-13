@@ -1,0 +1,1394 @@
+2026-04-13 19:17:20.081 +08:00 [INF] User profile is available. Using 'C:\Users\CoOkER\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-13 19:17:20.291 +08:00 [INF] Now listening on: https://localhost:7066
+2026-04-13 19:17:20.292 +08:00 [INF] Now listening on: http://localhost:5043
+2026-04-13 19:17:20.360 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-13 19:17:20.362 +08:00 [INF] Hosting environment: Development
+2026-04-13 19:17:20.362 +08:00 [INF] Content root path: D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_API
+2026-04-13 19:17:21.485 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/index.html - null null
+2026-04-13 19:17:21.669 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/index.html - 200 null text/html;charset=utf-8 190.616ms
+2026-04-13 19:17:21.704 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-13 19:17:21.705 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_vs/browserLink - null null
+2026-04-13 19:17:21.711 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 7.1917ms
+2026-04-13 19:17:21.745 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_vs/browserLink - 200 null text/javascript; charset=UTF-8 40.6606ms
+2026-04-13 19:17:21.796 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - null null
+2026-04-13 19:17:21.823 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.9849ms
+2026-04-13 19:17:34.489 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:17:34.495 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:17:34.496 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 6.955ms
+2026-04-13 19:17:34.499 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:17:34.503 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:17:34.547 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:17:34.565 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:17:35.082 +08:00 [WRN] No store type was specified for the decimal property 'Money' on entity type 'Card'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-04-13 19:17:35.083 +08:00 [WRN] No store type was specified for the decimal property 'Money' on entity type 'Income'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-04-13 19:17:35.084 +08:00 [WRN] No store type was specified for the decimal property 'ChargeMoney' on entity type 'RechargePlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-04-13 19:17:35.085 +08:00 [WRN] No store type was specified for the decimal property 'Money' on entity type 'WriteOff'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-04-13 19:17:35.797 +08:00 [INF] Executed DbCommand (48ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:17:37.576 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 3006.7859ms
+2026-04-13 19:17:37.580 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:17:37.809 +08:00 [ERR] 发生未处理的异常：Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at VipRechargeSystem_Service.UserApp.UserService.GetUserDtoAsync(LoginDto dto) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Service\UserApp\UserService.Login.cs:line 17
+   at VipRechargeSystem_API.Controllers.LoginController.CheckLogin(LoginDto dto) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_API\Controllers\LoginController.cs:line 31
+   at lambda_method6(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at VipRechargeSystem_API.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_API\Middleware\GlobalExceptionMiddleware.cs:line 20
+2026-04-13 19:17:37.831 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 500 null application/json; charset=utf-8 3332.3459ms
+2026-04-13 19:19:06.443 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/index.html - null null
+2026-04-13 19:19:06.461 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/index.html - 200 null text/html;charset=utf-8 17.7623ms
+2026-04-13 19:19:06.507 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-13 19:19:06.509 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_vs/browserLink - null null
+2026-04-13 19:19:06.511 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 3.806ms
+2026-04-13 19:19:06.542 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_vs/browserLink - 200 null text/javascript; charset=UTF-8 33.455ms
+2026-04-13 19:19:06.589 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - null null
+2026-04-13 19:19:06.623 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 34.3268ms
+2026-04-13 19:19:08.300 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:19:08.302 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:19:08.302 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 3.0511ms
+2026-04-13 19:19:08.305 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:19:08.308 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:19:08.309 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:19:08.313 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:19:08.367 +08:00 [INF] Executed DbCommand (7ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:19:14.579 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 6265.3812ms
+2026-04-13 19:19:14.581 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:19:17.498 +08:00 [ERR] 发生未处理的异常：Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at VipRechargeSystem_Service.UserApp.UserService.GetUserDtoAsync(LoginDto dto)
+   at VipRechargeSystem_API.Controllers.LoginController.CheckLogin(LoginDto dto)
+   at lambda_method16(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at VipRechargeSystem_API.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context)
+2026-04-13 19:19:17.505 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 500 null application/json; charset=utf-8 9200.1297ms
+2026-04-13 19:19:32.608 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:19:32.610 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:19:32.611 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.4667ms
+2026-04-13 19:19:32.613 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:19:32.614 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:19:32.616 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:19:32.617 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:19:32.633 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:19:36.711 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 4092.8524ms
+2026-04-13 19:19:36.712 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:19:36.902 +08:00 [ERR] 发生未处理的异常：Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at VipRechargeSystem_Service.UserApp.UserService.GetUserDtoAsync(LoginDto dto)
+   at VipRechargeSystem_API.Controllers.LoginController.CheckLogin(LoginDto dto)
+   at lambda_method16(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at VipRechargeSystem_API.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context)
+2026-04-13 19:19:36.909 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 500 null application/json; charset=utf-8 4295.584ms
+2026-04-13 19:19:58.794 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:19:58.795 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:19:58.796 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.2593ms
+2026-04-13 19:19:58.798 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:19:58.799 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:19:58.800 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:19:58.800 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:19:58.805 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:20:08.534 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 9732.5138ms
+2026-04-13 19:20:08.535 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:20:09.616 +08:00 [ERR] 发生未处理的异常：Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at VipRechargeSystem_Service.UserApp.UserService.GetUserDtoAsync(LoginDto dto)
+   at VipRechargeSystem_API.Controllers.LoginController.CheckLogin(LoginDto dto)
+   at lambda_method16(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at VipRechargeSystem_API.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context)
+2026-04-13 19:20:09.623 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 500 null application/json; charset=utf-8 10825.0135ms
+2026-04-13 19:24:39.259 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:24:39.265 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:24:39.266 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 6.8996ms
+2026-04-13 19:24:39.269 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:24:39.270 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:24:39.271 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:24:39.272 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:24:39.286 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:25:35.248 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 55975.3555ms
+2026-04-13 19:25:35.250 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:25:35.538 +08:00 [ERR] 发生未处理的异常：Object reference not set to an instance of an object.
+System.NullReferenceException: Object reference not set to an instance of an object.
+   at VipRechargeSystem_Service.UserApp.UserService.GetUserDtoAsync(LoginDto dto)
+   at VipRechargeSystem_API.Controllers.LoginController.CheckLogin(LoginDto dto)
+   at lambda_method16(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at VipRechargeSystem_API.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context)
+2026-04-13 19:25:35.544 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 500 null application/json; charset=utf-8 56275.3902ms
+2026-04-13 19:27:16.098 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/index.html - null null
+2026-04-13 19:27:16.104 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/index.html - 200 null text/html;charset=utf-8 6.0852ms
+2026-04-13 19:27:16.155 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-13 19:27:16.158 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_vs/browserLink - null null
+2026-04-13 19:27:16.158 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 3.6494ms
+2026-04-13 19:27:16.168 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_vs/browserLink - 200 null text/javascript; charset=UTF-8 9.9018ms
+2026-04-13 19:27:16.263 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - null null
+2026-04-13 19:27:16.276 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 13.8608ms
+2026-04-13 19:28:25.964 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/index.html - null null
+2026-04-13 19:28:25.970 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/index.html - 200 null text/html;charset=utf-8 5.3648ms
+2026-04-13 19:28:26.016 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_vs/browserLink - null null
+2026-04-13 19:28:26.016 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-13 19:28:26.022 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 6.1504ms
+2026-04-13 19:28:26.030 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_vs/browserLink - 200 null text/javascript; charset=UTF-8 14.8342ms
+2026-04-13 19:28:26.063 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - null null
+2026-04-13 19:28:26.073 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 10.0709ms
+2026-04-13 19:28:30.632 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:28:30.634 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:28:30.635 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.4032ms
+2026-04-13 19:28:30.637 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:28:30.640 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:28:30.641 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:28:30.644 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:28:30.652 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:28:30.656 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:28:30.670 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 23.7827ms
+2026-04-13 19:28:30.671 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:28:30.672 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 35.1553ms
+2026-04-13 19:29:05.137 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:29:05.139 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:29:05.139 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.1332ms
+2026-04-13 19:29:05.141 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:29:05.143 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:29:05.150 +08:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-04-13 19:29:05.154 +08:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-04-13 19:29:05.154 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:29:05.155 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:29:05.159 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:29:05.161 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:29:05.162 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 5.7335ms
+2026-04-13 19:29:05.162 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:29:05.164 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 22.7773ms
+2026-04-13 19:29:16.975 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:29:16.977 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:29:16.977 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.0782ms
+2026-04-13 19:29:16.979 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 38
+2026-04-13 19:29:16.981 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:29:16.981 +08:00 [INF] Failed to validate the token.
+Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+ ---> Microsoft.IdentityModel.Tokens.SecurityTokenMalformedException: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken.ReadToken(String encodedJson)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebToken..ctor(String jwtEncodedString)
+   at Microsoft.IdentityModel.JsonWebTokens.JsonWebTokenHandler.ReadToken(String token, TokenValidationParameters validationParameters)
+   --- End of inner exception stack trace ---
+2026-04-13 19:29:16.983 +08:00 [INF] Bearer was not authenticated. Failure message: IDX14100: JWT is not well formed, there are no dots (.).
+The token needs to be in JWS or JWE Compact Serialization Format. (JWS): 'EncodedHeader.EndcodedPayload.EncodedSignature'. (JWE): 'EncodedProtectedHeader.EncodedEncryptedKey.EncodedInitializationVector.EncodedCiphertext.EncodedAuthenticationTag'.
+2026-04-13 19:29:16.984 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:29:16.985 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:29:17.000 +08:00 [INF] Executed DbCommand (13ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:29:17.041 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__guid_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[OwnerId] = @__guid_0 AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:29:17.054 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:29:17.118 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[IsDeleted], [u].[RoleId], [u].[UserId]
+FROM [UserRoleMapping] AS [u]
+WHERE [u].[UserId] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:29:17.133 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ToArray_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[IsDeleted], [r].[Name]
+FROM [Role] AS [r]
+WHERE [r].[Id] IN (
+    SELECT [t].[value]
+    FROM OPENJSON(@__ToArray_0) WITH ([value] bigint '$') AS [t]
+) AND [r].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:29:17.155 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:29:17.162 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 175.7636ms
+2026-04-13 19:29:17.163 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:29:17.164 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 184.8716ms
+2026-04-13 19:29:17.196 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:29:17.198 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:29:17.199 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - 204 null null 2.856ms
+2026-04-13 19:29:17.203 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:29:17.204 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:29:17.229 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:29:17.233 +08:00 [INF] Route matched with {action = "GetMemberDtos", controller = "Member"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto]] GetMemberDtosAsync(Int32, Int32, System.String) on controller VipRechargeSystem_API.Controllers.MemberController (VipRechargeSystem_API).
+2026-04-13 19:29:17.251 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[IsDeleted], [m].[MemberId], [m].[StoreId]
+FROM [MemberStoreMapping] AS [m]
+WHERE [m].[StoreId] = @__storeId_0 AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-04-13 19:29:17.287 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__Select_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[Gender], [m].[Guid], [m].[ImgId], [m].[IsDeleted], [m].[Name], [m].[Phone], [m].[UserName]
+FROM [Member] AS [m]
+WHERE [m].[Id] IN (
+    SELECT [s0].[value]
+    FROM OPENJSON(@__Select_1) WITH ([value] bigint '$') AS [s0]
+) AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+2026-04-13 19:29:17.307 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] IN (
+    SELECT [i0].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i0]
+) AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:29:17.319 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto, VipRechargeSystem_Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-13 19:29:17.322 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API) in 86.0687ms
+2026-04-13 19:29:17.322 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:29:17.323 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - 200 null application/json; charset=utf-8 120.3882ms
+2026-04-13 19:29:59.194 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:29:59.198 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:29:59.199 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 5.3681ms
+2026-04-13 19:29:59.201 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:29:59.203 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:29:59.203 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:29:59.204 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:29:59.208 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:29:59.210 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:29:59.210 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 5.7931ms
+2026-04-13 19:29:59.211 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:29:59.212 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 10.5968ms
+2026-04-13 19:30:05.049 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:30:05.050 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:30:05.051 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.1756ms
+2026-04-13 19:30:05.054 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:30:05.055 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:30:05.055 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:30:05.056 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:30:05.059 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:30:05.061 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:30:05.063 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 5.6095ms
+2026-04-13 19:30:05.063 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:30:05.064 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 11.0543ms
+2026-04-13 19:30:45.519 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:30:45.521 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:30:45.521 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.1883ms
+2026-04-13 19:30:45.523 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:30:45.525 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:30:45.525 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:30:45.526 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:30:45.530 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:30:45.532 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:30:45.533 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 5.8706ms
+2026-04-13 19:30:45.534 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:30:45.535 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 11.3117ms
+2026-04-13 19:32:16.211 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:32:16.216 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:32:16.217 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 6.2124ms
+2026-04-13 19:32:16.219 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:32:16.221 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:32:16.221 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:32:16.222 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:32:16.227 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:32:16.228 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:32:16.229 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 5.9039ms
+2026-04-13 19:32:16.230 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:32:16.231 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 11.6264ms
+2026-04-13 19:32:27.539 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:32:27.540 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:32:27.541 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.3115ms
+2026-04-13 19:32:27.543 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:32:27.544 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:32:27.545 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:32:27.545 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:32:27.549 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:32:27.551 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:32:27.552 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 5.7048ms
+2026-04-13 19:32:27.553 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:32:27.553 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 10.4525ms
+2026-04-13 19:34:21.550 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:34:21.551 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:34:21.552 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.0654ms
+2026-04-13 19:34:21.554 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 31
+2026-04-13 19:34:21.555 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:34:21.556 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:34:21.557 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:34:21.561 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:34:21.563 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:34:21.564 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 6.3158ms
+2026-04-13 19:34:21.565 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:34:21.566 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 11.9992ms
+2026-04-13 19:37:23.288 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:37:23.294 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:37:23.294 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 6.3036ms
+2026-04-13 19:37:23.297 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 38
+2026-04-13 19:37:23.298 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:37:23.299 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:37:23.300 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:37:23.305 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:37:23.311 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__guid_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[OwnerId] = @__guid_0 AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:37:23.314 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:37:23.319 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[IsDeleted], [u].[RoleId], [u].[UserId]
+FROM [UserRoleMapping] AS [u]
+WHERE [u].[UserId] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:37:23.323 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ToArray_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[IsDeleted], [r].[Name]
+FROM [Role] AS [r]
+WHERE [r].[Id] IN (
+    SELECT [t].[value]
+    FROM OPENJSON(@__ToArray_0) WITH ([value] bigint '$') AS [t]
+) AND [r].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:37:23.326 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:37:23.327 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 26.5323ms
+2026-04-13 19:37:23.328 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:37:23.329 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 32.2685ms
+2026-04-13 19:37:23.359 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:37:23.361 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:37:23.362 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - 204 null null 3.0869ms
+2026-04-13 19:37:23.366 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:37:23.367 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:37:23.370 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:37:23.371 +08:00 [INF] Route matched with {action = "GetMemberDtos", controller = "Member"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto]] GetMemberDtosAsync(Int32, Int32, System.String) on controller VipRechargeSystem_API.Controllers.MemberController (VipRechargeSystem_API).
+2026-04-13 19:37:23.376 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[IsDeleted], [m].[MemberId], [m].[StoreId]
+FROM [MemberStoreMapping] AS [m]
+WHERE [m].[StoreId] = @__storeId_0 AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-04-13 19:37:23.384 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__Select_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[Gender], [m].[Guid], [m].[ImgId], [m].[IsDeleted], [m].[Name], [m].[Phone], [m].[UserName]
+FROM [Member] AS [m]
+WHERE [m].[Id] IN (
+    SELECT [s0].[value]
+    FROM OPENJSON(@__Select_1) WITH ([value] bigint '$') AS [s0]
+) AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+2026-04-13 19:37:23.390 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] IN (
+    SELECT [i0].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i0]
+) AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:37:23.392 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto, VipRechargeSystem_Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-13 19:37:23.393 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API) in 21.1577ms
+2026-04-13 19:37:23.394 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:37:23.394 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - 200 null application/json; charset=utf-8 28.7378ms
+2026-04-13 19:37:45.018 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Store - null null
+2026-04-13 19:37:45.020 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:37:45.020 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Store - 204 null null 2.7787ms
+2026-04-13 19:37:45.025 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Store - null null
+2026-04-13 19:37:45.026 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:37:45.029 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API)'
+2026-04-13 19:37:45.033 +08:00 [INF] Route matched with {action = "GetStoreDto", controller = "Store"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.StoreApp.Dtos.StoreDto] GetStoreDtoAsync() on controller VipRechargeSystem_API.Controllers.StoreController (VipRechargeSystem_API).
+2026-04-13 19:37:45.041 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:37:45.045 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.StoreApp.Dtos.StoreDto'.
+2026-04-13 19:37:45.047 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API) in 12.5921ms
+2026-04-13 19:37:45.048 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API)'
+2026-04-13 19:37:45.049 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Store - 200 null application/json; charset=utf-8 24.1214ms
+2026-04-13 19:37:45.053 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/RechargePlan - null null
+2026-04-13 19:37:45.054 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:37:45.054 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/RechargePlan - 204 null null 1.7989ms
+2026-04-13 19:37:45.056 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/RechargePlan - null null
+2026-04-13 19:37:45.058 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:37:45.058 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.RechargePlanController.GetRechargePlanDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:37:45.062 +08:00 [INF] Route matched with {action = "GetRechargePlanDtos", controller = "RechargePlan"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[VipRechargeSystem_Service.RechargePlanApp.Dtos.RechargePlanDto]] GetRechargePlanDtosAsync() on controller VipRechargeSystem_API.Controllers.RechargePlanController (VipRechargeSystem_API).
+2026-04-13 19:37:45.075 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[ChargeMoney], [r].[Guid], [r].[IsDeleted], [r].[IsSelected], [r].[StoreId], [r].[Times]
+FROM [RechargePlan] AS [r]
+WHERE [r].[StoreId] = @__storeId_0 AND [r].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [r].[ChargeMoney]
+2026-04-13 19:37:45.090 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[VipRechargeSystem_Service.RechargePlanApp.Dtos.RechargePlanDto, VipRechargeSystem_Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-13 19:37:45.098 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.RechargePlanController.GetRechargePlanDtosAsync (VipRechargeSystem_API) in 35.5072ms
+2026-04-13 19:37:45.099 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.RechargePlanController.GetRechargePlanDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:37:45.100 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/RechargePlan - 200 null application/json; charset=utf-8 44.0591ms
+2026-04-13 19:39:44.681 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:39:44.688 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:39:44.689 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 8.2409ms
+2026-04-13 19:39:44.692 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:39:44.694 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:39:44.695 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 404 0 null 2.6574ms
+2026-04-13 19:39:44.697 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7066/api/User, Response status code: 404
+2026-04-13 19:41:33.798 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:41:33.805 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:41:33.806 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 7.5814ms
+2026-04-13 19:41:33.810 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:41:33.811 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:41:33.812 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 404 0 null 2.6111ms
+2026-04-13 19:41:33.814 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7066/api/User, Response status code: 404
+2026-04-13 19:41:39.061 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:41:39.063 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:41:39.063 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 2.7034ms
+2026-04-13 19:41:39.068 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:41:39.069 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:41:39.070 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 404 0 null 2.6592ms
+2026-04-13 19:41:39.072 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7066/api/User, Response status code: 404
+2026-04-13 19:42:48.991 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:42:48.997 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:42:48.998 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 6.7958ms
+2026-04-13 19:42:49.001 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:42:49.003 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:42:49.004 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 404 0 null 2.675ms
+2026-04-13 19:42:49.006 +08:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET https://localhost:7066/api/User, Response status code: 404
+2026-04-13 19:48:51.403 +08:00 [INF] User profile is available. Using 'C:\Users\CoOkER\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-04-13 19:48:51.626 +08:00 [INF] Now listening on: https://localhost:7066
+2026-04-13 19:48:51.627 +08:00 [INF] Now listening on: http://localhost:5043
+2026-04-13 19:48:51.698 +08:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-04-13 19:48:51.700 +08:00 [INF] Hosting environment: Development
+2026-04-13 19:48:51.700 +08:00 [INF] Content root path: D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_API
+2026-04-13 19:48:52.658 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/index.html - null null
+2026-04-13 19:48:52.813 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/index.html - 200 null text/html;charset=utf-8 157.5668ms
+2026-04-13 19:48:52.849 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - null null
+2026-04-13 19:48:52.850 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/_vs/browserLink - null null
+2026-04-13 19:48:52.858 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_framework/aspnetcore-browser-refresh.js - 200 13778 application/javascript; charset=utf-8 8.2761ms
+2026-04-13 19:48:52.898 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/_vs/browserLink - 200 null text/javascript; charset=UTF-8 48.0037ms
+2026-04-13 19:48:52.945 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - null null
+2026-04-13 19:48:52.989 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 44.6743ms
+2026-04-13 19:48:56.610 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=0 - null null
+2026-04-13 19:48:56.617 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:48:56.619 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=0 - 204 null null 9.1196ms
+2026-04-13 19:48:56.623 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=0 - null null
+2026-04-13 19:48:56.627 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:48:56.742 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:48:56.778 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:48:57.207 +08:00 [WRN] No store type was specified for the decimal property 'Money' on entity type 'Card'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-04-13 19:48:57.209 +08:00 [WRN] No store type was specified for the decimal property 'Money' on entity type 'Income'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-04-13 19:48:57.210 +08:00 [WRN] No store type was specified for the decimal property 'ChargeMoney' on entity type 'RechargePlan'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-04-13 19:48:57.211 +08:00 [WRN] No store type was specified for the decimal property 'Money' on entity type 'WriteOff'. This will cause values to be silently truncated if they do not fit in the default precision and scale. Explicitly specify the SQL server column type that can accommodate all the values in 'OnModelCreating' using 'HasColumnType', specify precision and scale using 'HasPrecision', or configure a value converter using 'HasConversion'.
+2026-04-13 19:48:58.037 +08:00 [INF] Executed DbCommand (44ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:48:58.154 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 1371.6311ms
+2026-04-13 19:48:58.156 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:48:58.216 +08:00 [ERR] 发生未处理的异常：An exception was thrown while attempting to evaluate a LINQ query parameter expression. See the inner exception for more information. To show additional information call 'DbContextOptionsBuilder.EnableSensitiveDataLogging'.
+System.InvalidOperationException: An exception was thrown while attempting to evaluate a LINQ query parameter expression. See the inner exception for more information. To show additional information call 'DbContextOptionsBuilder.EnableSensitiveDataLogging'.
+ ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at System.Linq.Expressions.Interpreter.Instruction.NullCheck(Object o)
+   at System.Linq.Expressions.Interpreter.FuncCallInstruction`2.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.Interpreter.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.LightLambda.Run(Object[] arguments)
+   at System.Dynamic.Utils.DelegateHelpers.FuncThunk[TReturn](Func`2 handler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.GetValue(Expression expression, String& parameterName)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.GetValue(Expression expression, String& parameterName)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Evaluate(Expression expression, Boolean generateParameter)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Linq.Expressions.ExpressionVisitor.VisitBinary(BinaryExpression node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Linq.Expressions.ExpressionVisitor.VisitLambda[T](Expression`1 node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Linq.Expressions.ExpressionVisitor.VisitUnary(UnaryExpression node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Dynamic.Utils.ExpressionVisitorUtils.VisitArguments(ExpressionVisitor visitor, IArgumentProvider nodes)
+   at System.Linq.Expressions.ExpressionVisitor.VisitMethodCall(MethodCallExpression node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Dynamic.Utils.ExpressionVisitorUtils.VisitArguments(ExpressionVisitor visitor, IArgumentProvider nodes)
+   at System.Linq.Expressions.ExpressionVisitor.VisitMethodCall(MethodCallExpression node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.ExtractParameters(Expression expression, Boolean clearEvaluatedValues)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.ExtractParameters(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExtractParameters(Expression query, IParameterValues parameterValues, IDiagnosticsLogger`1 logger, Boolean parameterize, Boolean generateContextAccessors)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.ExecuteAsync[TResult](Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.FirstOrDefaultAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at VipRechargeSystem_Service.UserApp.UserService.GetUserForAsync(Int64 userId) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Service\UserApp\UserService.cs:line 130
+   at VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync(Int64 userId) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_API\Controllers\UserController.cs:line 53
+   at lambda_method6(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at VipRechargeSystem_API.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_API\Middleware\GlobalExceptionMiddleware.cs:line 21
+2026-04-13 19:48:58.293 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=0 - 500 null application/json; charset=utf-8 1670.4794ms
+2026-04-13 19:49:00.771 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/WriteOff?page=1&take=20 - null null
+2026-04-13 19:49:00.773 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:00.774 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/WriteOff?page=1&take=20 - 204 null null 3.1326ms
+2026-04-13 19:49:00.777 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/WriteOff?page=1&take=20 - null null
+2026-04-13 19:49:00.779 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:00.791 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.WriteOffController.GetWriteOffDtos (VipRechargeSystem_API)'
+2026-04-13 19:49:00.796 +08:00 [INF] Route matched with {action = "GetWriteOffDtos", controller = "WriteOff"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[VipRechargeSystem_Service.WriteOffApp.Dtos.WriteOffDto]] GetWriteOffDtos(Int32, Int32) on controller VipRechargeSystem_API.Controllers.WriteOffController (VipRechargeSystem_API).
+2026-04-13 19:49:00.857 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__storeId_0='?' (DbType = Int64), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [w].[Id], [w].[CardId], [w].[Date], [w].[IsDeleted], [w].[IsRecharge], [w].[Money], [w].[StoreId], [w].[Times], [w].[UserId]
+FROM [WriteOff] AS [w]
+WHERE [w].[StoreId] = @__storeId_0 AND [w].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [w].[Id] DESC
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-04-13 19:49:00.953 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[CreateTime], [c].[ExpirationTime], [c].[IsDeleted], [c].[MemberId], [c].[Money], [c].[No], [c].[StateId], [c].[StoreId], [c].[Times]
+FROM [Card] AS [c]
+WHERE [c].[Id] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [c].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:00.977 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:00.999 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[Gender], [m].[Guid], [m].[ImgId], [m].[IsDeleted], [m].[Name], [m].[Phone], [m].[UserName]
+FROM [Member] AS [m]
+WHERE [m].[Id] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [m].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:01.018 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] IN (
+    SELECT [i0].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i0]
+) AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:01.032 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:01.066 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[VipRechargeSystem_Service.WriteOffApp.Dtos.WriteOffDto, VipRechargeSystem_Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-13 19:49:01.090 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.WriteOffController.GetWriteOffDtos (VipRechargeSystem_API) in 291.9751ms
+2026-04-13 19:49:01.091 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.WriteOffController.GetWriteOffDtos (VipRechargeSystem_API)'
+2026-04-13 19:49:01.092 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/WriteOff?page=1&take=20 - 200 null application/json; charset=utf-8 315.3206ms
+2026-04-13 19:49:01.652 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=0 - null null
+2026-04-13 19:49:01.654 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:01.655 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=0 - 204 null null 2.6419ms
+2026-04-13 19:49:01.658 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=0 - null null
+2026-04-13 19:49:01.659 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:01.661 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:49:01.661 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:49:01.675 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:01.735 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 72.0817ms
+2026-04-13 19:49:01.736 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:49:01.774 +08:00 [ERR] 发生未处理的异常：An exception was thrown while attempting to evaluate a LINQ query parameter expression. See the inner exception for more information. To show additional information call 'DbContextOptionsBuilder.EnableSensitiveDataLogging'.
+System.InvalidOperationException: An exception was thrown while attempting to evaluate a LINQ query parameter expression. See the inner exception for more information. To show additional information call 'DbContextOptionsBuilder.EnableSensitiveDataLogging'.
+ ---> System.NullReferenceException: Object reference not set to an instance of an object.
+   at System.Linq.Expressions.Interpreter.Instruction.NullCheck(Object o)
+   at System.Linq.Expressions.Interpreter.FuncCallInstruction`2.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.Interpreter.Run(InterpretedFrame frame)
+   at System.Linq.Expressions.Interpreter.LightLambda.Run(Object[] arguments)
+   at System.Dynamic.Utils.DelegateHelpers.FuncThunk[TReturn](Func`2 handler)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.GetValue(Expression expression, String& parameterName)
+   --- End of inner exception stack trace ---
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.GetValue(Expression expression, String& parameterName)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Evaluate(Expression expression, Boolean generateParameter)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Linq.Expressions.ExpressionVisitor.VisitBinary(BinaryExpression node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.VisitBinary(BinaryExpression binaryExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Linq.Expressions.ExpressionVisitor.VisitLambda[T](Expression`1 node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Linq.Expressions.ExpressionVisitor.VisitUnary(UnaryExpression node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Dynamic.Utils.ExpressionVisitorUtils.VisitArguments(ExpressionVisitor visitor, IArgumentProvider nodes)
+   at System.Linq.Expressions.ExpressionVisitor.VisitMethodCall(MethodCallExpression node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at System.Dynamic.Utils.ExpressionVisitorUtils.VisitArguments(ExpressionVisitor visitor, IArgumentProvider nodes)
+   at System.Linq.Expressions.ExpressionVisitor.VisitMethodCall(MethodCallExpression node)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.VisitMethodCall(MethodCallExpression methodCallExpression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.Visit(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.ExtractParameters(Expression expression, Boolean clearEvaluatedValues)
+   at Microsoft.EntityFrameworkCore.Query.Internal.ParameterExtractingExpressionVisitor.ExtractParameters(Expression expression)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExtractParameters(Expression query, IParameterValues parameterValues, IDiagnosticsLogger`1 logger, Boolean parameterize, Boolean generateContextAccessors)
+   at Microsoft.EntityFrameworkCore.Query.Internal.QueryCompiler.ExecuteAsync[TResult](Expression query, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.Query.Internal.EntityQueryProvider.ExecuteAsync[TResult](Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, Expression expression, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.ExecuteAsync[TSource,TResult](MethodInfo operatorMethodInfo, IQueryable`1 source, CancellationToken cancellationToken)
+   at Microsoft.EntityFrameworkCore.EntityFrameworkQueryableExtensions.FirstOrDefaultAsync[TSource](IQueryable`1 source, CancellationToken cancellationToken)
+   at VipRechargeSystem_Service.UserApp.UserService.GetUserForAsync(Int64 userId) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Service\UserApp\UserService.cs:line 130
+   at VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync(Int64 userId) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_API\Controllers\UserController.cs:line 53
+   at lambda_method6(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeInnerFilterAsync>g__Awaited|13_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at VipRechargeSystem_API.Middleware.GlobalExceptionMiddleware.InvokeAsync(HttpContext context) in D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_API\Middleware\GlobalExceptionMiddleware.cs:line 21
+2026-04-13 19:49:01.786 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=0 - 500 null application/json; charset=utf-8 128.4971ms
+2026-04-13 19:49:14.098 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:49:14.099 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:14.100 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.4286ms
+2026-04-13 19:49:14.103 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 38
+2026-04-13 19:49:14.105 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:14.105 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:49:14.108 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:49:14.141 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:14.149 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__guid_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[OwnerId] = @__guid_0 AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:14.156 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:14.167 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[IsDeleted], [u].[RoleId], [u].[UserId]
+FROM [UserRoleMapping] AS [u]
+WHERE [u].[UserId] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:14.180 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ToArray_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[IsDeleted], [r].[Name]
+FROM [Role] AS [r]
+WHERE [r].[Id] IN (
+    SELECT [t].[value]
+    FROM OPENJSON(@__ToArray_0) WITH ([value] bigint '$') AS [t]
+) AND [r].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:14.194 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:49:14.199 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 89.7084ms
+2026-04-13 19:49:14.200 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:49:14.201 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 98.3508ms
+2026-04-13 19:49:14.245 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:49:14.247 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:14.247 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - 204 null null 2.7621ms
+2026-04-13 19:49:14.252 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:49:14.253 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:14.255 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:49:14.258 +08:00 [INF] Route matched with {action = "GetMemberDtos", controller = "Member"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto]] GetMemberDtosAsync(Int32, Int32, System.String) on controller VipRechargeSystem_API.Controllers.MemberController (VipRechargeSystem_API).
+2026-04-13 19:49:14.269 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[IsDeleted], [m].[MemberId], [m].[StoreId]
+FROM [MemberStoreMapping] AS [m]
+WHERE [m].[StoreId] = @__storeId_0 AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-04-13 19:49:14.305 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__Select_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[Gender], [m].[Guid], [m].[ImgId], [m].[IsDeleted], [m].[Name], [m].[Phone], [m].[UserName]
+FROM [Member] AS [m]
+WHERE [m].[Id] IN (
+    SELECT [s0].[value]
+    FROM OPENJSON(@__Select_1) WITH ([value] bigint '$') AS [s0]
+) AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+2026-04-13 19:49:14.311 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] IN (
+    SELECT [i0].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i0]
+) AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:14.317 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto, VipRechargeSystem_Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-13 19:49:14.319 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API) in 59.4533ms
+2026-04-13 19:49:14.320 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:49:14.321 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - 200 null application/json; charset=utf-8 69.7843ms
+2026-04-13 19:49:15.235 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:49:15.237 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:15.238 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 2.4886ms
+2026-04-13 19:49:15.241 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:49:15.242 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:49:15.243 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:49:15.244 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:49:15.247 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:49:15.254 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:49:15.257 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:49:15.258 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 13.6037ms
+2026-04-13 19:49:15.259 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:49:15.260 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 200 null application/json; charset=utf-8 19.326ms
+2026-04-13 19:50:49.438 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:50:49.446 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:50:49.447 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 9.4548ms
+2026-04-13 19:50:49.453 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:50:49.455 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:50:49.456 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:50:49.458 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:50:49.466 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:50:49.471 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:50:49.474 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:50:49.476 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 15.2445ms
+2026-04-13 19:50:49.478 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:50:49.480 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 200 null application/json; charset=utf-8 27.4277ms
+2026-04-13 19:51:00.913 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:51:00.916 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:00.916 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 3.441ms
+2026-04-13 19:51:00.921 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:51:00.923 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:00.924 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:00.925 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:51:00.933 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:00.938 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:51:00.940 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:51:00.941 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 10.843ms
+2026-04-13 19:51:00.942 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:00.943 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 200 null application/json; charset=utf-8 22.0429ms
+2026-04-13 19:51:03.163 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:51:03.166 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:03.167 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 3.566ms
+2026-04-13 19:51:03.170 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:51:03.172 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:03.173 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:03.174 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:51:03.178 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:03.181 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:51:03.183 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:51:03.184 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 8.7358ms
+2026-04-13 19:51:03.186 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:03.187 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 200 null application/json; charset=utf-8 16.8237ms
+2026-04-13 19:51:07.388 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:51:07.390 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:07.390 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=1 - 204 null null 2.4485ms
+2026-04-13 19:51:07.396 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=1 - null null
+2026-04-13 19:51:07.397 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:07.398 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:07.399 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:51:07.407 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:07.413 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:51:07.416 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:51:07.417 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 15.3414ms
+2026-04-13 19:51:07.419 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:07.420 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=1 - 200 null application/json; charset=utf-8 24.8599ms
+2026-04-13 19:51:29.671 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:51:29.673 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:29.673 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.0726ms
+2026-04-13 19:51:29.675 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 39
+2026-04-13 19:51:29.677 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:29.677 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:29.678 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:51:29.683 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:29.686 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__guid_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[OwnerId] = @__guid_0 AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:29.690 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:29.694 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[IsDeleted], [u].[RoleId], [u].[UserId]
+FROM [UserRoleMapping] AS [u]
+WHERE [u].[UserId] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:29.699 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ToArray_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[IsDeleted], [r].[Name]
+FROM [Role] AS [r]
+WHERE [r].[Id] IN (
+    SELECT [t].[value]
+    FROM OPENJSON(@__ToArray_0) WITH ([value] bigint '$') AS [t]
+) AND [r].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:29.701 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:51:29.701 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 22.7788ms
+2026-04-13 19:51:29.702 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:29.703 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 28.2644ms
+2026-04-13 19:51:29.741 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:51:29.745 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:29.747 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - 204 null null 6.0092ms
+2026-04-13 19:51:29.751 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:51:29.753 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:29.755 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:29.756 +08:00 [INF] Route matched with {action = "GetMemberDtos", controller = "Member"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto]] GetMemberDtosAsync(Int32, Int32, System.String) on controller VipRechargeSystem_API.Controllers.MemberController (VipRechargeSystem_API).
+2026-04-13 19:51:29.761 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[IsDeleted], [m].[MemberId], [m].[StoreId]
+FROM [MemberStoreMapping] AS [m]
+WHERE [m].[StoreId] = @__storeId_0 AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-04-13 19:51:29.769 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__Select_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[Gender], [m].[Guid], [m].[ImgId], [m].[IsDeleted], [m].[Name], [m].[Phone], [m].[UserName]
+FROM [Member] AS [m]
+WHERE [m].[Id] IN (
+    SELECT [s0].[value]
+    FROM OPENJSON(@__Select_1) WITH ([value] bigint '$') AS [s0]
+) AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+2026-04-13 19:51:29.776 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] IN (
+    SELECT [i0].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i0]
+) AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:29.777 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto, VipRechargeSystem_Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-13 19:51:29.778 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API) in 21.1693ms
+2026-04-13 19:51:29.779 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:29.780 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - 200 null application/json; charset=utf-8 28.6698ms
+2026-04-13 19:51:30.579 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=6 - null null
+2026-04-13 19:51:30.581 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:30.582 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=6 - 204 null null 2.7291ms
+2026-04-13 19:51:30.585 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=6 - null null
+2026-04-13 19:51:30.586 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:30.587 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:30.588 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:51:30.592 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:30.595 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:51:30.597 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:51:30.598 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 8.9748ms
+2026-04-13 19:51:30.598 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:51:30.599 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=6 - 200 null application/json; charset=utf-8 14.7644ms
+2026-04-13 19:51:37.408 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:51:37.410 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:37.410 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.4301ms
+2026-04-13 19:51:37.413 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 40
+2026-04-13 19:51:37.415 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:37.415 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:37.416 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:51:37.421 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:37.423 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:51:37.429 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 11.4317ms
+2026-04-13 19:51:37.430 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:37.431 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 17.6742ms
+2026-04-13 19:51:42.569 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:51:42.571 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:42.571 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.4004ms
+2026-04-13 19:51:42.574 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 40
+2026-04-13 19:51:42.575 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:42.576 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:42.576 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:51:42.591 +08:00 [INF] Executed DbCommand (12ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:42.592 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:51:42.593 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 15.7262ms
+2026-04-13 19:51:42.594 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:42.595 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 20.3793ms
+2026-04-13 19:51:54.775 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:51:54.776 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:54.777 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.1108ms
+2026-04-13 19:51:54.779 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 39
+2026-04-13 19:51:54.789 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:54.789 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:54.790 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:51:54.792 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:54.796 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:51:54.796 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 5.4961ms
+2026-04-13 19:51:54.797 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:54.798 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 18.993ms
+2026-04-13 19:51:59.336 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:51:59.337 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:59.338 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 1.985ms
+2026-04-13 19:51:59.341 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 39
+2026-04-13 19:51:59.342 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:51:59.343 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:59.343 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:51:59.347 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:51:59.349 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:51:59.350 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 5.0586ms
+2026-04-13 19:51:59.350 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:51:59.351 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 10.7119ms
+2026-04-13 19:52:03.104 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:52:03.105 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:03.106 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.1136ms
+2026-04-13 19:52:03.108 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 40
+2026-04-13 19:52:03.110 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:03.110 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:52:03.111 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:52:03.114 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:03.118 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__guid_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[OwnerId] = @__guid_0 AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:03.122 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:03.126 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[IsDeleted], [u].[RoleId], [u].[UserId]
+FROM [UserRoleMapping] AS [u]
+WHERE [u].[UserId] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:03.132 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ToArray_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[IsDeleted], [r].[Name]
+FROM [Role] AS [r]
+WHERE [r].[Id] IN (
+    SELECT [t].[value]
+    FROM OPENJSON(@__ToArray_0) WITH ([value] bigint '$') AS [t]
+) AND [r].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:03.134 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:52:03.134 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 22.6119ms
+2026-04-13 19:52:03.135 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:52:03.136 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 27.8054ms
+2026-04-13 19:52:03.172 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:52:03.176 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:03.178 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - 204 null null 6.2423ms
+2026-04-13 19:52:03.184 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:52:03.186 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:03.187 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:03.188 +08:00 [INF] Route matched with {action = "GetMemberDtos", controller = "Member"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto]] GetMemberDtosAsync(Int32, Int32, System.String) on controller VipRechargeSystem_API.Controllers.MemberController (VipRechargeSystem_API).
+2026-04-13 19:52:03.199 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[IsDeleted], [m].[MemberId], [m].[StoreId]
+FROM [MemberStoreMapping] AS [m]
+WHERE [m].[StoreId] = @__storeId_0 AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-04-13 19:52:03.207 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__Select_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[Gender], [m].[Guid], [m].[ImgId], [m].[IsDeleted], [m].[Name], [m].[Phone], [m].[UserName]
+FROM [Member] AS [m]
+WHERE [m].[Id] IN (
+    SELECT [s0].[value]
+    FROM OPENJSON(@__Select_1) WITH ([value] bigint '$') AS [s0]
+) AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+2026-04-13 19:52:03.213 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] IN (
+    SELECT [i0].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i0]
+) AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:03.214 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto, VipRechargeSystem_Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-13 19:52:03.215 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API) in 24.0174ms
+2026-04-13 19:52:03.216 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:03.217 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - 200 null application/json; charset=utf-8 33.4309ms
+2026-04-13 19:52:04.304 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:52:04.306 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:04.307 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - 204 null null 3.8475ms
+2026-04-13 19:52:04.310 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:52:04.312 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:04.313 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:04.314 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:52:04.318 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:04.323 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:52:04.324 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:52:04.326 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 10.0955ms
+2026-04-13 19:52:04.327 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:04.328 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=10 - 200 null application/json; charset=utf-8 17.8193ms
+2026-04-13 19:52:08.909 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:52:08.912 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:08.912 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - 204 null null 3.1113ms
+2026-04-13 19:52:08.919 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:52:08.921 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:08.921 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:08.923 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:52:08.926 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:08.929 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:52:08.931 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:52:08.934 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 9.5506ms
+2026-04-13 19:52:08.935 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:08.937 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=10 - 200 null application/json; charset=utf-8 17.9132ms
+2026-04-13 19:52:09.454 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/RoleByRoleId?roleId=1 - null null
+2026-04-13 19:52:09.456 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:09.457 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/RoleByRoleId?roleId=1 - 204 null null 2.4629ms
+2026-04-13 19:52:09.459 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/RoleByRoleId?roleId=1 - null null
+2026-04-13 19:52:09.461 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:09.461 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.RoleController.GetRoleByRoleIdAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:09.464 +08:00 [INF] Route matched with {action = "GetRoleByRoleId", controller = "Role"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Domain.Role] GetRoleByRoleIdAsync(Int64) on controller VipRechargeSystem_API.Controllers.RoleController (VipRechargeSystem_API).
+2026-04-13 19:52:09.473 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__roleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[IsDeleted], [u].[RoleId], [u].[UserId]
+FROM [UserRoleMapping] AS [u]
+WHERE [u].[RoleId] = @__roleId_0
+2026-04-13 19:52:09.479 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userRole_RoleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[IsDeleted], [r].[Name]
+FROM [Role] AS [r]
+WHERE [r].[Id] = @__userRole_RoleId_0
+2026-04-13 19:52:09.481 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Domain.Role'.
+2026-04-13 19:52:09.481 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.RoleController.GetRoleByRoleIdAsync (VipRechargeSystem_API) in 15.4491ms
+2026-04-13 19:52:09.482 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.RoleController.GetRoleByRoleIdAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:09.483 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/RoleByRoleId?roleId=1 - 200 null application/json; charset=utf-8 23.9423ms
+2026-04-13 19:52:32.620 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:52:32.622 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:32.622 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - 204 null null 2.7264ms
+2026-04-13 19:52:32.627 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:52:32.628 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:52:32.629 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:32.630 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:52:32.634 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:52:32.638 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:52:32.640 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:52:32.641 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 9.909ms
+2026-04-13 19:52:32.642 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:52:32.643 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=10 - 200 null application/json; charset=utf-8 16.746ms
+2026-04-13 19:53:43.030 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:53:43.036 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:53:43.036 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - 204 null null 6.9466ms
+2026-04-13 19:53:43.039 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:53:43.041 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:53:43.042 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:53:43.042 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:53:43.047 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:53:43.051 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:53:43.053 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:53:43.054 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 10.2578ms
+2026-04-13 19:53:43.055 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:53:43.057 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=10 - 200 null application/json; charset=utf-8 17.7738ms
+2026-04-13 19:56:39.198 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Store - null null
+2026-04-13 19:56:39.206 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:39.206 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Store - 204 null null 8.8094ms
+2026-04-13 19:56:39.210 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Store - null null
+2026-04-13 19:56:39.211 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:39.213 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:39.216 +08:00 [INF] Route matched with {action = "GetStoreDto", controller = "Store"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.StoreApp.Dtos.StoreDto] GetStoreDtoAsync() on controller VipRechargeSystem_API.Controllers.StoreController (VipRechargeSystem_API).
+2026-04-13 19:56:39.222 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:39.227 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.StoreApp.Dtos.StoreDto'.
+2026-04-13 19:56:39.230 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API) in 12.4772ms
+2026-04-13 19:56:39.231 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:39.232 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Store - 200 null application/json; charset=utf-8 22.6365ms
+2026-04-13 19:56:42.127 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:56:42.129 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:42.131 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=10 - 204 null null 4.2091ms
+2026-04-13 19:56:42.137 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=10 - null null
+2026-04-13 19:56:42.139 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:42.139 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:42.141 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:56:42.148 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:42.157 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:56:42.160 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:56:42.161 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 17.3302ms
+2026-04-13 19:56:42.163 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:42.165 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=10 - 200 null application/json; charset=utf-8 29.044ms
+2026-04-13 19:56:48.142 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Login - null null
+2026-04-13 19:56:48.144 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:48.144 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Login - 204 null null 2.0115ms
+2026-04-13 19:56:48.147 +08:00 [INF] Request starting HTTP/2 POST https://localhost:7066/api/Login - application/json 39
+2026-04-13 19:56:48.148 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:48.148 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:56:48.149 +08:00 [INF] Route matched with {action = "CheckLogin", controller = "Login"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg] CheckLogin(VipRechargeSystem_Service.UserApp.Dtos.LoginDto) on controller VipRechargeSystem_API.Controllers.LoginController (VipRechargeSystem_API).
+2026-04-13 19:56:48.153 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__dto_UserName_0='?' (Size = 4000), @__ToMd5_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[UserName] = @__dto_UserName_0 AND [u].[Password] = @__ToMd5_1 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:48.157 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__guid_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[OwnerId] = @__guid_0 AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:48.160 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:48.176 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [u].[Id], [u].[IsDeleted], [u].[RoleId], [u].[UserId]
+FROM [UserRoleMapping] AS [u]
+WHERE [u].[UserId] IN (
+    SELECT [i].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i]
+) AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:48.181 +08:00 [INF] Executed DbCommand (3ms) [Parameters=[@__ToArray_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [r].[Id], [r].[IsDeleted], [r].[Name]
+FROM [Role] AS [r]
+WHERE [r].[Id] IN (
+    SELECT [t].[value]
+    FROM OPENJSON(@__ToArray_0) WITH ([value] bigint '$') AS [t]
+) AND [r].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:48.183 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Common.HttpResponseMsg.HttpResponseMsg'.
+2026-04-13 19:56:48.184 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API) in 33.6046ms
+2026-04-13 19:56:48.185 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.LoginController.CheckLogin (VipRechargeSystem_API)'
+2026-04-13 19:56:48.186 +08:00 [INF] Request finished HTTP/2 POST https://localhost:7066/api/Login - 200 null application/json; charset=utf-8 39.2856ms
+2026-04-13 19:56:48.242 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:56:48.245 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:48.246 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Members?page=1&take=20&searchText= - 204 null null 4.1866ms
+2026-04-13 19:56:48.254 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - null null
+2026-04-13 19:56:48.260 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:48.261 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:48.261 +08:00 [INF] Route matched with {action = "GetMemberDtos", controller = "Member"}. Executing controller action with signature System.Threading.Tasks.Task`1[System.Collections.Generic.List`1[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto]] GetMemberDtosAsync(Int32, Int32, System.String) on controller VipRechargeSystem_API.Controllers.MemberController (VipRechargeSystem_API).
+2026-04-13 19:56:48.266 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__storeId_0='?' (DbType = Int64), @__p_1='?' (DbType = Int32), @__p_2='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[IsDeleted], [m].[MemberId], [m].[StoreId]
+FROM [MemberStoreMapping] AS [m]
+WHERE [m].[StoreId] = @__storeId_0 AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+OFFSET @__p_1 ROWS FETCH NEXT @__p_2 ROWS ONLY
+2026-04-13 19:56:48.273 +08:00 [INF] Executed DbCommand (5ms) [Parameters=[@__Select_1='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [m].[Id], [m].[Gender], [m].[Guid], [m].[ImgId], [m].[IsDeleted], [m].[Name], [m].[Phone], [m].[UserName]
+FROM [Member] AS [m]
+WHERE [m].[Id] IN (
+    SELECT [s0].[value]
+    FROM OPENJSON(@__Select_1) WITH ([value] bigint '$') AS [s0]
+) AND [m].[IsDeleted] = CAST(0 AS bit)
+ORDER BY [m].[Id] DESC
+2026-04-13 19:56:48.279 +08:00 [INF] Executed DbCommand (4ms) [Parameters=[@__ids_0='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SELECT [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] IN (
+    SELECT [i0].[value]
+    FROM OPENJSON(@__ids_0) WITH ([value] bigint '$') AS [i0]
+) AND [i].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:48.281 +08:00 [INF] Executing ObjectResult, writing value of type 'System.Collections.Generic.List`1[[VipRechargeSystem_Service.MemberApp.Dtos.MemberDto, VipRechargeSystem_Service, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-04-13 19:56:48.282 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API) in 19.6143ms
+2026-04-13 19:56:48.283 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.MemberController.GetMemberDtosAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:48.284 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Members?page=1&take=20&searchText= - 200 null application/json; charset=utf-8 29.9221ms
+2026-04-13 19:56:48.951 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=6 - null null
+2026-04-13 19:56:48.953 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:48.954 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=6 - 204 null null 3.7344ms
+2026-04-13 19:56:48.960 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=6 - null null
+2026-04-13 19:56:48.962 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:48.963 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:48.966 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:56:48.971 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:48.978 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:56:48.983 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:56:48.984 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 15.2675ms
+2026-04-13 19:56:48.986 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:48.987 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=6 - 200 null application/json; charset=utf-8 27.2385ms
+2026-04-13 19:56:49.580 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/RoleByRoleId?roleId=2 - null null
+2026-04-13 19:56:49.582 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:49.583 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/RoleByRoleId?roleId=2 - 204 null null 2.9662ms
+2026-04-13 19:56:49.586 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/RoleByRoleId?roleId=2 - null null
+2026-04-13 19:56:49.587 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:49.588 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.RoleController.GetRoleByRoleIdAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:49.589 +08:00 [INF] Route matched with {action = "GetRoleByRoleId", controller = "Role"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Domain.Role] GetRoleByRoleIdAsync(Int64) on controller VipRechargeSystem_API.Controllers.RoleController (VipRechargeSystem_API).
+2026-04-13 19:56:49.593 +08:00 [INF] Executed DbCommand (2ms) [Parameters=[@__roleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[IsDeleted], [u].[RoleId], [u].[UserId]
+FROM [UserRoleMapping] AS [u]
+WHERE [u].[RoleId] = @__roleId_0
+2026-04-13 19:56:49.596 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userRole_RoleId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [r].[Id], [r].[IsDeleted], [r].[Name]
+FROM [Role] AS [r]
+WHERE [r].[Id] = @__userRole_RoleId_0
+2026-04-13 19:56:49.599 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Domain.Role'.
+2026-04-13 19:56:49.600 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.RoleController.GetRoleByRoleIdAsync (VipRechargeSystem_API) in 10.1005ms
+2026-04-13 19:56:49.601 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.RoleController.GetRoleByRoleIdAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:49.603 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/RoleByRoleId?roleId=2 - 200 null application/json; charset=utf-8 16.7853ms
+2026-04-13 19:56:50.533 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/User?userId=6 - null null
+2026-04-13 19:56:50.535 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:50.535 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/User?userId=6 - 204 null null 2.5827ms
+2026-04-13 19:56:50.541 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/User?userId=6 - null null
+2026-04-13 19:56:50.544 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:50.545 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:50.547 +08:00 [INF] Route matched with {action = "GetUserForMe", controller = "User"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.UserApp.Dtos.UserForMe] GetUserForMeAsync(Int64) on controller VipRechargeSystem_API.Controllers.UserController (VipRechargeSystem_API).
+2026-04-13 19:56:50.552 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__userId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [u].[Id], [u].[Guid], [u].[ImgId], [u].[IsDeleted], [u].[Password], [u].[Phone], [u].[StoreId], [u].[UserName]
+FROM [User] AS [u]
+WHERE [u].[Id] = @__userId_0 AND [u].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:50.560 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__user_ImgId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [i].[Id], [i].[ImgUrl], [i].[IsDeleted], [i].[OwnerId]
+FROM [Image] AS [i]
+WHERE [i].[Id] = @__user_ImgId_0
+2026-04-13 19:56:50.563 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.UserApp.Dtos.UserForMe'.
+2026-04-13 19:56:50.564 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API) in 14.6732ms
+2026-04-13 19:56:50.565 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.UserController.GetUserForMeAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:50.567 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/User?userId=6 - 200 null application/json; charset=utf-8 25.8385ms
+2026-04-13 19:56:51.101 +08:00 [INF] Request starting HTTP/2 OPTIONS https://localhost:7066/api/Store - null null
+2026-04-13 19:56:51.103 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:51.104 +08:00 [INF] Request finished HTTP/2 OPTIONS https://localhost:7066/api/Store - 204 null null 3.3011ms
+2026-04-13 19:56:51.108 +08:00 [INF] Request starting HTTP/2 GET https://localhost:7066/api/Store - null null
+2026-04-13 19:56:51.109 +08:00 [INF] CORS policy execution successful.
+2026-04-13 19:56:51.110 +08:00 [INF] Executing endpoint 'VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:51.111 +08:00 [INF] Route matched with {action = "GetStoreDto", controller = "Store"}. Executing controller action with signature System.Threading.Tasks.Task`1[VipRechargeSystem_Service.StoreApp.Dtos.StoreDto] GetStoreDtoAsync() on controller VipRechargeSystem_API.Controllers.StoreController (VipRechargeSystem_API).
+2026-04-13 19:56:51.114 +08:00 [INF] Executed DbCommand (1ms) [Parameters=[@__storeId_0='?' (DbType = Int64)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [s].[Id], [s].[Address], [s].[City], [s].[ContactName], [s].[ContactPhone], [s].[Guid], [s].[IsDeleted], [s].[Name]
+FROM [Store] AS [s]
+WHERE [s].[Id] = @__storeId_0 AND [s].[IsDeleted] = CAST(0 AS bit)
+2026-04-13 19:56:51.117 +08:00 [INF] Executing ObjectResult, writing value of type 'VipRechargeSystem_Service.StoreApp.Dtos.StoreDto'.
+2026-04-13 19:56:51.117 +08:00 [INF] Executed action VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API) in 5.4079ms
+2026-04-13 19:56:51.118 +08:00 [INF] Executed endpoint 'VipRechargeSystem_API.Controllers.StoreController.GetStoreDtoAsync (VipRechargeSystem_API)'
+2026-04-13 19:56:51.120 +08:00 [INF] Request finished HTTP/2 GET https://localhost:7066/api/Store - 200 null application/json; charset=utf-8 12.287ms

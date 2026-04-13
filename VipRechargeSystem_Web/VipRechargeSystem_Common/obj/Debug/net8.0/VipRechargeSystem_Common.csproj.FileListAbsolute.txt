@@ -1,0 +1,15 @@
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\bin\Debug\net8.0\VipRechargeSystem_Common.deps.json
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\bin\Debug\net8.0\VipRechargeSystem_Common.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\bin\Debug\net8.0\VipRechargeSystem_Common.pdb
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\VipRechargeSystem_Common.csproj.AssemblyReference.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\VipRechargeSystem_Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\VipRechargeSystem_Common.AssemblyInfoInputs.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\VipRechargeSystem_Common.AssemblyInfo.cs
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\VipRechargeSystem_Common.csproj.CoreCompileInputs.cache
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\VipRechargeSystem_Common.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\refint\VipRechargeSystem_Common.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\VipRechargeSystem_Common.pdb
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\ref\VipRechargeSystem_Common.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\bin\Debug\net8.0\VipRechargeSystem_Domain.dll
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\bin\Debug\net8.0\VipRechargeSystem_Domain.pdb
+D:\Desktop\项目实战\会员充值系统\VipRechargeSystem\VipRechargeSystem_Web\VipRechargeSystem_Common\obj\Debug\net8.0\VipRecha.B7652F06.Up2Date

@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VipRechargeSystem_API", "VipRechargeSystem_API\VipRechargeSystem_API.csproj", "{157CCADA-F7EC-4684-BBD5-B5DC4228C0A9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VipRechargeSystem_Domain", "VipRechargeSystem_Domin\VipRechargeSystem_Domain.csproj", "{E5762675-ADFC-4899-B476-106857C28710}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VipRechargeSystem_Core", "VipRechargeSystem_Core\VipRechargeSystem_Core.csproj", "{A6A741F5-FA6F-4130-B482-3781789ACDC6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VipRechargeSystem_Service", "VipRechargeSystem_Service\VipRechargeSystem_Service.csproj", "{79113570-69FD-4B5D-A9C3-79D1331AE627}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VipRechargeSystem_Common", "VipRechargeSystem_Common\VipRechargeSystem_Common.csproj", "{EA1436AB-FF7D-4A40-B896-CE6ECD6798D6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{157CCADA-F7EC-4684-BBD5-B5DC4228C0A9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{157CCADA-F7EC-4684-BBD5-B5DC4228C0A9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{157CCADA-F7EC-4684-BBD5-B5DC4228C0A9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{157CCADA-F7EC-4684-BBD5-B5DC4228C0A9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E5762675-ADFC-4899-B476-106857C28710}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E5762675-ADFC-4899-B476-106857C28710}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E5762675-ADFC-4899-B476-106857C28710}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E5762675-ADFC-4899-B476-106857C28710}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A6A741F5-FA6F-4130-B482-3781789ACDC6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A6A741F5-FA6F-4130-B482-3781789ACDC6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A6A741F5-FA6F-4130-B482-3781789ACDC6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A6A741F5-FA6F-4130-B482-3781789ACDC6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{79113570-69FD-4B5D-A9C3-79D1331AE627}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{79113570-69FD-4B5D-A9C3-79D1331AE627}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{79113570-69FD-4B5D-A9C3-79D1331AE627}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{79113570-69FD-4B5D-A9C3-79D1331AE627}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EA1436AB-FF7D-4A40-B896-CE6ECD6798D6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EA1436AB-FF7D-4A40-B896-CE6ECD6798D6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EA1436AB-FF7D-4A40-B896-CE6ECD6798D6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EA1436AB-FF7D-4A40-B896-CE6ECD6798D6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

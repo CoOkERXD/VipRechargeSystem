@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\VipRechargeSystem_API.props" />
+</Project>
